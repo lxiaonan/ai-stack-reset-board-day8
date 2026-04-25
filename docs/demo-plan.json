@@ -1,0 +1,10 @@
+{
+  "viewport": { "width": 1440, "height": 1400 },
+  "initialWaitMs": 1400,
+  "steps": [
+    { "waitForSelector": "#load-demo", "click": { "selector": "#load-demo" }, "waitMs": 1100 },
+    { "waitForSelector": "[data-scenario-button='lean']", "click": { "selector": "[data-scenario-button='lean']" }, "waitMs": 700 },
+    { "waitForSelector": "#save-snapshot", "click": { "selector": "#save-snapshot" }, "waitMs": 700 },
+    { "waitForSelector": "[data-scenario-button='explore']", "click": { "selector": "[data-scenario-button='explore']" }, "waitMs": 700 }
+  ]
+}
